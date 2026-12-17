@@ -1,0 +1,10 @@
+# Plunko
+
+> Plan a fishing trip on iPhone with local wind and daylight, get a reminder and keep a private catch log. Compare seven days with Plunko Pro.
+
+## App information
+
+- [Fishing planner and FAQ](https://qwerpap.github.io/plunko-legal/)
+- [Support](https://qwerpap.github.io/plunko-legal/support.html)
+- [Privacy](https://qwerpap.github.io/plunko-legal/privacy.html)
+- [Terms](https://qwerpap.github.io/plunko-legal/terms.html)

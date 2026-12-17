@@ -1,0 +1,23 @@
+:root{color-scheme:light;--ink:#062e2c;--foam:#f9f7eb;--gold:#ffcf78}
+*{box-sizing:border-box}
+body{background:var(--foam);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;margin:0}
+header,footer,.top{background:var(--ink);color:var(--foam)}
+nav,.top>div,article,footer>div{max-width:1060px;margin:auto;padding:26px clamp(18px,5vw,55px)}
+nav,footer>div{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+nav a:first-child{font-size:26px;font-weight:900;letter-spacing:-1px;text-decoration:none;margin-right:auto}
+a{color:inherit;text-underline-offset:4px;overflow-wrap:anywhere}
+a:hover{color:#008b78}
+.top>div{display:flex;align-items:center;gap:6%;padding-bottom:0}
+.top p{max-width:445px;color:#d3e8df}
+.top aside{width:34%;flex-shrink:0;max-height:550px;overflow:hidden}
+aside img{display:block;width:100%;border:8px solid #041515;border-radius:14% / 7%;height:auto}
+h1,h2,h3{line-height:1.09;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,70px);margin:22px 0}
+em{font-family:Georgia,serif;color:var(--gold)}
+small{font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px}
+article{max-width:800px;padding-block:52px}
+article h2{margin-top:38px;font-size:26px}
+article h2:first-child{margin-top:0}
+footer{font-size:15px}
+footer span{margin-right:auto}
+@media(max-width:650px){.top>div{display:block}.top aside{width:80%;margin:32px auto 0;max-height:380px}nav{font-size:14px;gap:11px}}
